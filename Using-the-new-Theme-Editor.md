@@ -1,4 +1,4 @@
-This wiki page is a guide on how to use the new Theme Editor introduced with v0.3.3. As the Theme Editor provides a lot of features and you are basically editing the Theme file directly (but still via an UI), this guide aims to assist you in understanding how to use and work with all the features.
+This wiki page is a guide on how to use the new Theme Editor introduced with v0.3.3. As the Theme Editor provides a lot of features and you are basically editing the Theme file directly (but still via an UI), this guide aims to assist you in understanding how to work with all the features.
 
 # Structure of Themes
 
@@ -38,9 +38,9 @@ This group contains the theme for a key and allows for many sub-groups (denoted 
 
 ### Sub-grouping the `key` class
 
-You can add specific themes for every key by adding another key group with special modifiers attached. The sub-group allows for the same attributes as the `key`, although if you only want to override a specific attribute (e.g. `foreground`), FlorisBoard will fetch the other attributes from the base key style. The base syntax for the sub group name is as follows:
-
 NOTE: In v0.3.3 only, the group name input won't accept colons. This prevents you from creating new groups within the UI. v0.3.4 will fix this.
+
+You can add specific themes for every key by adding another key group with special modifiers attached. The sub-group allows for the same attributes as the `key`, although if you only want to override a specific attribute (e.g. `foreground`), FlorisBoard will fetch the other attributes from the base key style. The base syntax for the sub group name is as follows:
 
 - `key:<label_of_key>:<caps_modifier>` - Using both a label and a caps modifier
 - `key::<caps_modifier>` - Using only a caps modifier
