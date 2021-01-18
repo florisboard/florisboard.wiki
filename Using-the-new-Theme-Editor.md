@@ -40,6 +40,8 @@ This group contains the theme for a key and allows for many sub-groups (denoted 
 
 You can add specific themes for every key by adding another key group with special modifiers attached. The sub-group allows for the same attributes as the `key`, although if you only want to override a specific attribute (e.g. `foreground`), FlorisBoard will fetch the other attributes from the base key style. The base syntax for the sub group name is as follows:
 
+NOTE: In v0.3.3 only, the group name input won't accept colons. This prevents you from creating new groups within the UI. v0.3.4 will fix this.
+
 - `key:<label_of_key>:<caps_modifier>` - Using both a label and a caps modifier
 - `key::<caps_modifier>` - Using only a caps modifier
 - `key:<label_of_key>` - Using only a label
