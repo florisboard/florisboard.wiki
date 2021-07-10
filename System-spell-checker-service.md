@@ -7,7 +7,7 @@ FlorisBoard is able to perform spell checking of input text on a system level wi
 
 ## How do I set up the Floris spell checker?
 
-The spelling preferences are currently accessible through _Home > Spelling prefs_ (subject to change in the near future). First click on _Active spell checker_, which takes you to the system spell checker settings. There, change the spell checker from your default one to "FlorisBoard". While in this screen, you can also set the mode (called "Language" on most devices) the Floris spell checker should use. There are two modes available:
+The spelling preferences are accessible through _Typing > Corrections > Spell checker_. First click on _Active spell checker_, which takes you to the system spell checker settings. There, change the spell checker from your default one to "FlorisBoard". While in this screen, you can also set the mode (called "Language" on most devices) the Floris spell checker should use. There are two modes available:
 - **Use system languages**: this mode uses the default language set across the entire system and will thus only recognize words for this language. You must provide a dictionary with a matching locale for this language.
 - **Use keyboard subtypes**: will use the language of the current Floris keyboard subtype. Note that changing the subtype while writing in a text field may require a restart of the app you are using.
 
@@ -33,4 +33,4 @@ Check if the language you are writing in matches with the one currently active (
 
 ## Known issues
 
-- Greek dictionaries (`el[_GR]`) don't want to load for some reason, thus no spellchecking for this language currently. Currently in investigation.
+- Some Greek dictionaries (`el[_GR]`) don't want to load due to unsupported affix rules, thus you may need to search for a few Greek dictionaries and try them out until you find one that works. Currently in investigation.
