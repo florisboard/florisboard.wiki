@@ -1,5 +1,5 @@
 **Applies to**: v0.3.13-beta05 or newer  
-**Current implementation status**: Experimental 
+**Current implementation status**: Beta 
 
 ---
 
@@ -30,7 +30,3 @@ Check if the language you are writing in matches with the one currently active (
 1. Make sure you have set the mode correctly in the system spell checker activity, else no dictionary will be chosen.
 2. Some fields like URL bars in browsers specifically disable spell checking, thus no spell checking occurs here. Try out a messaging app like WhatsApp, Signal etc., these apps have spell check enabled for the message input field.
 3. Try out if your default spell checker is working for the apps you tested FlorisBoard's spell checker. If it does not work either, this means either all apps disable spell checking or the system spell check manager fails to work correctly.
-
-## Known issues
-
-- Some Greek dictionaries (`el[_GR]`) don't want to load due to unsupported affix rules, thus you may need to search for a few Greek dictionaries and try them out until you find one that works. Currently in investigation.
