@@ -1,3 +1,5 @@
+**This wiki is not valid anymore beginning from 0.3.14-beta09 and greater**
+
 This wiki page is a guide on how to use the new Theme Editor introduced with v0.3.3. As the Theme Editor provides a lot of features and you are basically editing the Theme file directly (but still via an UI), this guide aims to assist you in understanding how to work with all the features.
 
 # Structure of Themes
