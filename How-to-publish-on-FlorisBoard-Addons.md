@@ -1,2 +1,46 @@
 > [!IMPORTANT]
 > This wiki entry is a draft and the instructions are NOT VALID YET
+
+This wiki exclusively explains how to publish your own extension on the official [FlorisBoard Addons Store][store_url]. If you have questions regarding creating extensions or how to properly package them, please head to [this wiki entry](https://github.com/florisboard/florisboard/wiki/Creating-and-Packaging-Extensions).
+
+> [!NOTE]
+> During the initial beta release phase the Addons Store only accepts theme extensions. Uploading other types of extensions will not be approved by the reviewing team for now. Later on we plan to add support for language packs and keyboard extensions.
+
+## Publishing requirements
+
+To publish on the official Addons Store you need to meet a few requirements:
+1) You need to have a GitHub account
+2) Your extension source needs to be published in a publicly accessible source repo (on any platform or self-hosted)
+3) Your extension must be published under an FSF or OSI approved license
+4) Each of your extension must be published under a valid and unique ID
+5) The extension ID has the following requirements:<br>
+  a) The general form is similar to Java™ package names and basically resembles a reverse domain<br>
+  b) The ID must be prefixed with a reverse domain you own, or `io.github.<github_username>`<br>
+  c) You can choose any subdomain you want, but once set and published you cannot change it again
+6) Your extension must adhere to the [code of conduct](https://github.com/florisboard/florisboard/blob/master/CODE_OF_CONDUCT.md). Violations will lead to temporary bans, in repeated cases to permant bans accross all FlorisBoard platforms and repositories. 
+
+## Register Account
+
+Head to the Addons Store and sign up using the GitHub button. We only access minimal data (user email addresses) from your account, nothing else, and use your public GitHub username as the Addons Store username.
+
+> [!NOTE]
+> We may add support for login with other platforms in the future, however for now we only support GitHub.
+
+### (Optional) Add custom domain
+
+If you plan to use a custom domain now it is a good point to add it to your account. Click on your profile image > Domains, here you can manage all your verified domains. You will notice that the `io.github.<github_username>` domain has automatically been granted, however you can add a domain and follow the instructions on-screen to verify your domain.
+
+> [!IMPORTANT]
+> To be able to verify your custom domain you need access to be DNS record. If you do not have access directly please ask the admin of it kindly to add the TXT verification code to the DNS record. Also sometimes DNS updates can take up to 30 minutes to propagate, so if the verification takes some time, don't immediately panic.
+
+## Create publishing project
+
+Click on your profile image > New project and fill out the required meta data. The extension ID is chosen and fixed in this screen. If for some reason you made an error, you can delete and recreate the project without any consequences.
+
+### Create initial release
+
+
+
+[store_url]: https://www.youtube.com/watch?v=dQw4w9WgXcQ
+[ACTUAL_store_url]: https://beta.addons.florisboard.org
+
