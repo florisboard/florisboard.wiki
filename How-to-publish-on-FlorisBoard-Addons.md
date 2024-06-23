@@ -26,12 +26,13 @@ Head to the Addons Store and sign up using the GitHub button. We only access min
 > [!NOTE]
 > We may add support for login with other platforms in the future, however for now we only support GitHub.
 
-### (Optional) Add custom domain
-
-If you plan to use a custom domain now it is a good point to add it to your account. Click on your profile image > Domains, here you can manage all your verified domains. You will notice that the `io.github.<github_username>` domain has automatically been granted, however you can add a domain and follow the instructions on-screen to verify your domain.
+## (Optional) Adding Custom Domains
+If you plan on using a custom domain, now is the right time to add it to your account.
+To add a custom domain click on your profile image and select "Domains". This is where you can manage all your verified domains. You will notice that `io.github.<github_username>` has been verified for you automatically.
+To add other domains follow the instructions displayed there.
 
 > [!IMPORTANT]
-> To be able to verify your custom domain you need access to be DNS record. If you do not have access directly please ask the admin of it kindly to add the TXT verification code to the DNS record. Also sometimes DNS updates can take up to 30 minutes to propagate, so if the verification takes some time, don't immediately panic.
+> Custom domains require DNS verification. In order to verify that you have control over a domain, you will need to add a TXT record with a verification code to your DNS records. This may take up to 30 minutes as the DNS records can take some time to propagate. If you cannot modify the DNS records of your domain yourself, please contact the admin of your domain.
 
 ## Create publishing project
 
