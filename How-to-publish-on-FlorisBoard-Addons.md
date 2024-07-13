@@ -12,7 +12,7 @@ To publish on the official Addons Store you need to meet a few requirements:
 1) You need to have a GitHub account
 2) Your extension source needs to be published in a publicly accessible source repo (on any platform or self-hosted)
 3) Your extension must be published under an FSF or OSI approved license
-4) Your extension must adhere to the [code of conduct](https://github.com/florisboard/florisboard/blob/master/CODE_OF_CONDUCT.md). Violations will lead to temporary bans, and in repeated cases to permanent bans accross all FlorisBoard platforms and repositories. 
+4) Your extension must adhere to the [code of conduct](https://github.com/florisboard/florisboard/blob/master/CODE_OF_CONDUCT.md). Violations will lead to temporary bans, and in repeated cases to permanent bans across all FlorisBoard platforms and repositories. 
 5) Each of your extensions must be published under a valid and unique ID. It has the following requirements:<br>
   a) The general form is similar to Java™ package names and basically resembles a reverse domain<br>
   b) The ID must be prefixed with a reverse domain you own, or `io.github.<github_username>`<br>
@@ -40,13 +40,14 @@ To be able to publish releases of your extension, you need to create a publishin
 
 ### Create initial release
 
-You now need to upload the flex file to the Addons Store. For this create a release from the project UI, give it an approiate title/version and add the flex file.
-
-TODO: what's the further process?
+You now need to upload the flex file to the Addons Store. For this create a release from the project UI, give it an appropriate title/version and add the flex file.
 
 > [!IMPORTANT]
-> During the initial beta release phase every release has to go through a manual review process by the admins.
+> During the initial beta release phase every project change & release has to go through a manual review process by the admins. This means your project & release will be in a pending state until it has been approved by the reviewing team.
+
+### Creating subsequent releases
+
+Creating subsequent releases can be done in the same place as the initial release. Important is that the version string is newer than the previously provided version, else your new release won't be accepted.
 
 
-[store_url]: https://www.youtube.com/watch?v=dQw4w9WgXcQ
-[ACTUAL_store_url]: https://beta.addons.florisboard.org
+[store_url]: https://beta.addons.florisboard.org
