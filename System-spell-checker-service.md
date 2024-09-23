@@ -1,5 +1,6 @@
-**Applies to**: v0.3.13-beta05 or newer  
-**Current implementation status**: Beta 
+**Applies to**: v0.3.13-beta05 until 0.3.16 (inclusive)
+**Does NOT apply to**: 0.4.0 or newer  
+**Past implementation status**: Beta 
 
 ---
 
