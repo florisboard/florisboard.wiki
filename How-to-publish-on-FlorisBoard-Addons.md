@@ -1,3 +1,7 @@
+**Applies to**: v0.4.0-beta03 or newer
+
+---
+
 This wiki page exclusively explains how to publish your own extension on the official [FlorisBoard Addons Store][store_url]. If you have questions regarding creating extensions or how to properly package them, please check out the [Creating and Packaging Extensionse](https://github.com/florisboard/florisboard/wiki/Creating-and-Packaging-Extensions) guide.
 
 > [!NOTE]
