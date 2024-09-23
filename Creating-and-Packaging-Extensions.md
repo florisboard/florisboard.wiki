@@ -1,3 +1,7 @@
+**Applies to**: v0.4.0-beta03 or newer
+
+---
+
 ## Creating extensions
 
 For now only theme extensions can be dynamically created, language packs and keyboard extensions are only partially functional and only possible for the built-in extensions. Generally though you can create extensions both in-app or on a desktop, both approaches have their pros and cons, although in-app is recommended for beginners.
